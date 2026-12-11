@@ -37,6 +37,7 @@ Tested:
 | TP-Link Archer T2UH | 148f:761a | MT7610U | Tahoe 26.7.3 (OpenCore), Ventura 13 (Clover) - 2.4 + 5 GHz with 5.0.1.28 |
 | Alfa AWUS036ACM | 0e8d:7612 | MT7612U | Tahoe 26.7.3 (OpenCore), Ventura 13 (Clover) - 2.4 + 5 GHz with 5.0.1.28 |
 | TP-Link Archer T2UH (user report, HP EliteBook 840 G7) | 148f:761a | MT7610U | Tahoe 26.7.4 (OpenCore 1.0.9) - 2.4 + 5 GHz, release 1.0.4 |
+| [CHANEVE RT5572](https://www.aliexpress.com/item/1005007243146768.html) (dual 3 dBi internal antennas) | 148f:5572 | RT5572 | MACOS_BOOTLOADER - 2.4 + 5 GHz with 5.0.1.28 |
 
 ## Known adapters
 Retail products known to use a supported USB ID (from the Linux driver tables and the makers'
@@ -71,7 +72,7 @@ change the chip between hardware revisions. Full list of the 236 IDs:
 | ZyXEL NWD6505 | 0586:3425 | MT7610U |
 | Generic MT7601U 150 Mbps dongles | 148f:7601 | MT7601U |
 | Generic MT7601U 150 Mbps dongles | 148f:760b | MT7601U |
-| Generic RT5572 dongles | 148f:5572 | RT5572 |
+| CHANEVE RT5572, generic RT5572 dongles | 148f:5572 | RT5572 |
 | Generic RT5372 dongles | 148f:5372 | RT5372 |
 | Generic RT5370 dongles | 148f:5370 | RT5370 |
 | Generic RT3573 dongles | 148f:3573 | RT3573 |
