@@ -38,6 +38,7 @@ Tested:
 | Alfa AWUS036ACM | 0e8d:7612 | MT7612U | Tahoe 26.7.3 (OpenCore), Ventura 13 (Clover) - 2.4 + 5 GHz with 5.0.1.28 |
 | TP-Link Archer T2UH (user report, HP EliteBook 840 G7) | 148f:761a | MT7610U | Tahoe 26.7.4 (OpenCore 1.0.9) - 2.4 + 5 GHz, release 1.0.4 |
 | [CHANEVE RT5572](https://www.aliexpress.com/item/1005007243146768.html) (dual 3 dBi internal antennas) | 148f:5572 | RT5572 | MACOS_BOOTLOADER - 2.4 + 5 GHz with 5.0.1.28 |
+| [Ralink RT5370N USB Wi-Fi adapter](https://www.ebay.ca/itm/298398009847) | 148f:5370 | RT5370 | MACOS_BOOTLOADER - 2.4 GHz with 5.0.1.28 |
 
 ## Known adapters
 Retail products known to use a supported USB ID (from the Linux driver tables and the makers'
